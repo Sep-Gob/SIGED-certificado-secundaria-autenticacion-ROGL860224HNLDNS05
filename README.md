@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-ROGL860224HNLDNS05
+ROGL860224HNLDNS05
